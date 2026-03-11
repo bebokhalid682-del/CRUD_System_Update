@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <header class="w-100 bg-dark">
+        <nav class="container d-flex align-items-center justify-content-between p-2">
+            <div class="Nav_Logo">
+                <h2 class="text-white fw-bold">Logo</h2>
+            </div>
+            <div class="Nav_Search">
+                <div class="Search_Container d-flex align-items-center bg-success">
+                    <input type="search" placeholder="Search" class="form-control">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="Nav_Cart">
+                <i onclick="openCart()" class="fa-solid fa-cart-arrow-down fs-3"><span id="Cart_Value" class="d-flex align-items-center justify-content-center bg-danger">0</span></i>
+            </div>
+        </nav>
+    </header>
+    <div class="Filter p-2 bg-secondary">
+        <div class="Filter_Btn_Container container d-flex justify-content-center gap-3">
+            <button class="btn btn-danger">ALL</button>
+            <button class="btn btn-info">Nike</button>
+            <button class="btn btn-info">adidas</button>
+            <button class="btn btn-info">puma</button>
+            <button class="btn btn-info">Filter four</button>
+            <button class="btn btn-info">Filter five</button>
+        </div>
+    </div>
+    <div class="Prodact_Section pt-4">
+        <div class="Prodact_Section_Cards_Container container d-flex flex-wrap gap-4"></div>
+    </div>
+    <div class="Cart_Side_Collapse" id="open">
+        <table class="table table-bordered table-striped table-dark">
+            <thead class="text-center">
+                <tr>
+                    <th>#</th>
+                    <th>item</th>
+                    <th>Price</th>
+                    <th>QTY</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody class="text-center"></tbody>
+            <tfoot class="text-center fw-bold">
+                <td colspan="3">Total</td>
+                <td colspan="2" id="cart_total">0</td>
+            </tfoot>
+        </table>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./index.js"></script>
+</body>
+</html>

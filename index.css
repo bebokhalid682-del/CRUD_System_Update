@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+nav {
+  .Search_Container {
+    border-radius: 10px;
+    input {
+      width: 300px;
+      height: 35px;
+      padding-left: 10px;
+      border-top-left-radius: 10px;
+      border-bottom-left-radius: 10px;
+      border: 0;
+    }
+    i {
+      width: 40px;
+      color: white;
+      font-size: 20px;
+    }
+  }
+  .Nav_Cart {
+    i {
+      color: white;
+      position: relative;
+      span {
+        position: absolute;
+        top: -10px;
+        right: -5px;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        font-size: 9px;
+      }
+    }
+  }
+}
+.Card {
+  img {
+    width: 200px;
+    height: 150px;
+    object-fit: contain;
+  }
+}
+
+#open {
+  width: 0;
+  height: 435px;
+  position: fixed;
+  top: 116px;
+  right: 0;
+  transition: ease-in-out 0.6s;
+}
+i:hover{
+    cursor: pointer;
+}
